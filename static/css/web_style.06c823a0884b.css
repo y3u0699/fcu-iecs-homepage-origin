@@ -636,17 +636,24 @@ footer ul.social-icons {
 }
 
 .section-index-index .honor-card .card-body p {
-    color: #FC766A;
+    color: #1f2937;
     font-weight: 700;
 }
 
 .section-index-index .custom-btn-style {
-    background-color: #1b9dff;
-    border-color: #1b9dff #1b9dff #0084e7;
+    background-color: #0b5ed7;
+    border-color: #0b5ed7 #0b5ed7 #084298;
     color: #ffffff;
     padding: 0.7rem 2rem;
     border-radius: 50px;
     font-size: 12px;
+}
+
+.section-index-index a.btn.custom-btn-style,
+.section-index-index a.btn.custom-btn-style:hover,
+.section-index-index a.btn.custom-btn-style:focus,
+.section-index-index a.btn.custom-btn-style:active {
+    color: #ffffff;
 }
 
 .section-index-index h2 {
@@ -655,8 +662,8 @@ footer ul.social-icons {
 }
 
 .section-index-index .custom-btn-style:hover {
-    background-color: #41adff;
-    border-color: #4eb3ff #4eb3ff #1b9dff;
+    background-color: #0a58ca;
+    border-color: #0a58ca #0a58ca #084298;
     color: #ffffff;
 }
 
@@ -711,7 +718,7 @@ footer ul.social-icons {
 
 .section-index-index .swiper-slide img {
     width: 360px;
-    aspect-ratio: 16/9;
+    height: auto;
 }
 
 .section-index-index .index-about-backgroundimg {
@@ -761,7 +768,7 @@ footer ul.social-icons {
 
 .section-index-index .post-event-date {
     padding: 15px 20px;
-    background-color: #1b9dff;
+    background-color: #0b5ed7;
     color: #ffffff;
     font-size: 12px;
     margin-right: 30px;
@@ -791,6 +798,18 @@ footer ul.social-icons {
 
 .section-index-index .recent-event-short-description {
     font-size: 13px;
+}
+
+footer.custom-bg-color-1,
+footer.custom-bg-color-1 p,
+footer.custom-bg-color-1 li,
+footer.custom-bg-color-1 a {
+    color: #f8fafc;
+}
+
+footer.custom-bg-color-1 a:hover {
+    color: #ffffff;
+    text-decoration: underline;
 }
 
 .section-index-index .section-event {
